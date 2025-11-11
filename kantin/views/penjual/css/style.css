@@ -1,0 +1,158 @@
+/* 🌍 Global Modern Theme */
+body {
+  background: linear-gradient(135deg, #e3ecff, #f7faff);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  color: #333;
+}
+
+.order-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.order-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  width: 100%;
+  max-width: 800px;
+  transition: all 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #f0f4ff;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.order-header h3 {
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.order-id {
+  background: #e0e7ff;
+  color: #1e3a8a;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.order-info p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #555;
+}
+
+.order-info strong {
+  color: #111;
+}
+
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #f0f4ff !important;
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+.table td {
+  color: #444;
+  vertical-align: middle;
+}
+
+.total-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8faff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  font-size: 16px;
+  margin-top: 15px;
+  color: #111;
+}
+
+.total-box strong {
+  color: #2563eb;
+  font-size: 18px;
+}
+
+.btn-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 30px;
+  padding: 12px 0;
+  border-radius: 12px;
+  font-weight: 600;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  transition: all 0.25s ease;
+}
+
+.btn-back:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .order-card {
+    padding: 20px;
+  }
+
+  .order-header h3 {
+    font-size: 18px;
+  }
+
+  .table {
+    font-size: 13px;
+  }
+
+  .total-box {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .btn-back {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .order-id {
+    font-size: 12px;
+  }
+
+  .order-header h3 {
+    font-size: 16px;
+  }
+
+  .table th,
+  .table td {
+    font-size: 12px;
+  }
+}
